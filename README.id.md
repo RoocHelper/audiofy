@@ -31,7 +31,7 @@
 - **Cari** lagu, album, artis, dan playlist dari katalog YouTube Music.
 - **Beranda** berisi lagu teratas di negaramu (otomatis dari lokasi perangkat) **dan** lagu teratas global, rilis baru, serta genre.
 - **Langsung diputar** tanpa menunggu unduhan; lagu berikutnya disiapkan lebih dulu, jadi pindah lagu terasa instan.
-- **Koleksi**: suka lagu, simpan album/artis/playlist, dan buat playlist sendiri.
+- **Koleksi**: suka lagu, simpan album/artis/playlist, dan buat playlist sendiri dengan sampul pilihanmu (atau sampul lagu pertama).
 - **Impor playlist dari link** YouTube / YouTube Music: tempel link-nya, isinya jadi playlist di Audiofy.
 - **Radio otomatis**: saat antrean habis, lagu serupa terus diputar.
 
@@ -92,6 +92,9 @@
 - **Tombol media keyboard** dan kontrol media Windows (layar kunci, panel volume) ikut berfungsi.
 - **Pilih speaker / headset** langsung dari Audiofy (bawaannya mengikuti Windows).
 - **Timer tidur**: 15–90 menit atau di akhir lagu; musik mengecil pelan lalu berhenti.
+- **Mulai bersama Windows** (opsional): Audiofy terbuka di dekat jam, tanpa jendela yang menghalangi, saat kamu masuk Windows.
+- **Hotkey global**: putar/jeda, berikutnya, sebelumnya, volume, dan bisukan dari jendela mana pun, bahkan di atas game (lihat di bawah).
+- Tema **hitam pekat** untuk layar OLED dan ruangan gelap (**Pengaturan → Tampilan**).
 
 ### 💬 Status Discord
 - Teman Discord melihat **"Listening to Audiofy"** lengkap dengan judul, penyanyi, sampul, dan sisa waktu.
@@ -131,6 +134,15 @@ Buka **[halaman rilis terbaru](https://github.com/RoocHelper/audiofy/releases/la
 | `Ctrl + M` | Mini player |
 | `F` | Layar penuh (mode Video) |
 | `Esc` | Tutup layar pemutar |
+
+Ini jalan dari **jendela mana pun** (matikan di **Pengaturan → Windows & Discord**):
+
+| Tombol | Fungsi |
+|---|---|
+| `Ctrl + Alt + Spasi` | Putar / jeda |
+| `Ctrl + Alt + PageDown` / `PageUp` | Lagu berikutnya / sebelumnya |
+| `Ctrl + Alt + =` / `Ctrl + Alt + -` | Volume naik / turun |
+| `Ctrl + Alt + M` | Bisukan |
 
 ---
 

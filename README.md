@@ -31,7 +31,7 @@
 - **Search** songs, albums, artists and playlists from the YouTube Music catalogue.
 - **Home** shows your country's top songs (found from the device) **and** the global charts, new releases and genres.
 - **Plays straight away**, with nothing to download first; the next song is made ready in advance, so skipping is instant.
-- **Your library**: like songs, save albums, artists and playlists, and build playlists of your own.
+- **Your library**: like songs, save albums, artists and playlists, and build playlists of your own, each with a cover of your choosing (or the first song's).
 - **Import a playlist from a link** — paste a YouTube or YouTube Music playlist link and it becomes a playlist in Audiofy.
 - **Radio**: when the queue runs out, songs like the last one keep playing.
 
@@ -92,6 +92,9 @@
 - **Media keys** and the Windows media controls (lock screen, volume panel) work as they should.
 - **Choose a speaker or headset** from inside Audiofy (by default it follows Windows).
 - **Sleep timer**: 15–90 minutes or at the end of the song; the music fades out and stops.
+- **Start with Windows** (optional): Audiofy opens by the clock, with no window in the way, when you sign in.
+- **Global hotkeys**: play/pause, next, previous, volume and mute from any window, even over a game (see below).
+- **Pure black** theme for OLED screens and dark rooms (**Settings → Appearance**).
 
 ### 💬 Discord status
 - Friends on Discord see **"Listening to Audiofy"** with the title, the singer, the cover and the time left.
@@ -131,6 +134,15 @@ Open the **[latest release](https://github.com/RoocHelper/audiofy/releases/lates
 | `Ctrl + M` | Mini player |
 | `F` | Full screen (video mode) |
 | `Esc` | Close the player view |
+
+These work from **any window** (turn them off in **Settings → Windows & Discord**):
+
+| Key | What it does |
+|---|---|
+| `Ctrl + Alt + Space` | Play / pause |
+| `Ctrl + Alt + PageDown` / `PageUp` | Next / previous song |
+| `Ctrl + Alt + =` / `Ctrl + Alt + -` | Volume up / down |
+| `Ctrl + Alt + M` | Mute |
 
 ---
 
