@@ -31,7 +31,7 @@
 - **Search** songs, albums, artists and playlists from the YouTube Music catalogue.
 - **Home** shows your country's top songs (found from the device) **and** the global charts, new releases and genres.
 - **Plays straight away**, with nothing to download first; the next song is made ready in advance, so skipping is instant.
-- **Your library**: like songs, save albums, artists and playlists, and build playlists of your own, each with a cover of your choosing (or the first song's).
+- **Your library**: like songs, save albums, artists and playlists, and build playlists of your own, each with a cover of your choosing (or the first song's) and an order you set by dragging songs.
 - **Import a playlist from a link** — paste a YouTube or YouTube Music playlist link and it becomes a playlist in Audiofy.
 - **Radio**: when the queue runs out, songs like the last one keep playing.
 
@@ -69,6 +69,7 @@
 <img src="docs/images/equalizer.png" alt="The equalizer and karaoke" width="100%">
 
 - **Karaoke** with one button: the lead vocal is taken out while the bass and drums stay. How strongly is up to you.
+- **A cappella**: the karaoke turned round, only the singer's voice stays. **8D**: the song turns slowly round your head, one turn every 8 seconds (best on headphones). Like karaoke, both are always off when Audiofy opens.
 - **Change the key** up or down (±6) without changing the speed, so a song sits where your voice does.
 - **Hear my voice**: your microphone comes out of the speakers or headset along with the music, with echo and reverb. Audiofy shows the delay it measures; a wired headset is best.
 - **Karaoke screen**: the music video full screen with the lyrics along the bottom like karaoke subtitles (the line being sung and the one after it), filling word by word, and a 3‑2‑1 countdown before the singing starts again. The lyrics' size (small/medium/large) and place (bottom/top) are yours to set, and a **guide vocals** slider leaves a little of the singer in.

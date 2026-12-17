@@ -31,7 +31,7 @@
 - **Cari** lagu, album, artis, dan playlist dari katalog YouTube Music.
 - **Beranda** berisi lagu teratas di negaramu (otomatis dari lokasi perangkat) **dan** lagu teratas global, rilis baru, serta genre.
 - **Langsung diputar** tanpa menunggu unduhan; lagu berikutnya disiapkan lebih dulu, jadi pindah lagu terasa instan.
-- **Koleksi**: suka lagu, simpan album/artis/playlist, dan buat playlist sendiri dengan sampul pilihanmu (atau sampul lagu pertama).
+- **Koleksi**: suka lagu, simpan album/artis/playlist, dan buat playlist sendiri dengan sampul pilihanmu (atau sampul lagu pertama) dan urutan lagu yang bisa kamu atur dengan seret.
 - **Impor playlist dari link** YouTube / YouTube Music: tempel link-nya, isinya jadi playlist di Audiofy.
 - **Radio otomatis**: saat antrean habis, lagu serupa terus diputar.
 
@@ -69,6 +69,7 @@
 <img src="docs/images/equalizer.png" alt="Equalizer dan karaoke" width="100%">
 
 - **Karaoke** dengan satu tombol: suara penyanyi dihilangkan, bass dan drum tetap ada. Kekuatannya bisa diatur.
+- **A cappella**: karaoke yang dibalik, hanya suara penyanyi yang tersisa. **8D**: lagu berputar pelan mengelilingi kepalamu, satu putaran tiap 8 detik (paling enak dengan headphone). Seperti karaoke, keduanya selalu mati saat Audiofy dibuka.
 - **Ganti nada (key)** naik atau turun (±6) tanpa mengubah kecepatan, supaya pas dengan suaramu.
 - **Dengar suaraku**: suara mic keluar di speaker atau headset bersama musik, dengan gema dan reverb. Audiofy menampilkan jeda yang terukur; paling enak pakai headset kabel.
 - **Layar karaoke**: video musik layar penuh dengan lirik di bawah seperti subtitle karaoke (baris yang dinyanyikan dan baris berikutnya), warna berjalan per kata, dan hitung mundur 3‑2‑1 sebelum mulai menyanyi lagi. Ukuran lirik (kecil/sedang/besar) dan posisinya (bawah/atas) bisa diatur, dan ada slider **vokal panduan** untuk menyisakan sedikit suara penyanyi.
